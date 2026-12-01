@@ -1,0 +1,40 @@
+import React from "react";
+import SlideLayout from "../components/SlideLayout";
+import MetricCard from "../components/MetricCard";
+import ChartContainer from "../components/ChartContainer";
+
+export const meta = {
+  title: "Numerical distributions",
+  seconds: 28,
+  notes:
+    "Read each histogram by its own scale. A long upper tail makes the full order-value histogram difficult to read. The focused view keeps values through the 99th percentile. All valid observations are retained for modeling.",
+};
+
+export default function Slide6() {
+  return (
+    <SlideLayout
+      kicker="Exploratory data analysis · A / Univariate"
+      title="A long right tail changes the view of order value"
+      takeaway="Limiting the histogram to the bottom 99% reveals the typical range. All valid observations remain in the dataset."
+    >
+      <div className="hist-row">
+        {[
+          ["hist-login", "Login frequency"],
+          ["hist-calls", "Customer service calls"],
+          ["hist-cart", "Cart abandonment rate"],
+          ["hist-order", "Average order value · bottom 99%"],
+        ].map(([name, label]) => (
+          <div key={name}>
+            <h3>{label}</h3>
+            <ChartContainer name={name} label={label} height={208} />
+          </div>
+        ))}
+      </div>
+      <div className="metrics">
+        <MetricCard value="112.92" label="Median order value" />
+        <MetricCard value="252.30" label="99th percentile" />
+        <MetricCard value="9,666.38" label="Maximum order value" />
+      </div>
+    </SlideLayout>
+  );
+}
