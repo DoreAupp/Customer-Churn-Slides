@@ -10,7 +10,7 @@ const resolveOptional = (pkg, fallback) => {
   }
 };
 export default defineConfig({
-  base: "/Customer-Churn-Slides",
+  base: "/Customer-Churn-Slides/",
   build: {
     modulePreload: false,
     rollupOptions: { output: { format: "iife", inlineDynamicImports: true } },
