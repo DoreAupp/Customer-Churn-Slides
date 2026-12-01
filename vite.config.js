@@ -10,15 +10,15 @@ const resolveOptional = (pkg, fallback) => {
   }
 };
 export default defineConfig({
-  base: "/Customer-Churn-Slides/",
+  base: "./",
   build: {
     modulePreload: false,
     rollupOptions: { output: { format: "iife", inlineDynamicImports: true } },
   },
   resolve: {
     alias: {
-      "deck-icons": resolveOptional("lucide-react", "OfflineIcons.jsx"),
-      "deck-transition": resolveOptional("framer-motion", "OfflineMotion.jsx"),
+      "deck-icons": "lucide-react",
+      "deck-transition": "framer-motion",
     },
   },
   plugins: [
