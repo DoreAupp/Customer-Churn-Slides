@@ -6,9 +6,9 @@ import { models } from "../data/modelResults";
 
 export const meta = {
   title: "K-nearest neighbors",
-  seconds: 29,
+  seconds: 33,
   notes:
-    "KNN classifies a customer by the votes of nearby training customers after preprocessing. Test four neighborhood sizes and two weighting choices. At eleven uniform neighbors, predicted positives are relatively precise, but many churners lie in majority no-churn neighborhoods.",
+    "K-nearest neighbors | 1:57–2:30\n\nKNN predicts a customer’s class using nearby customers in the transformed feature space. Scaling matters because it uses distances. We compare four neighborhood sizes and two weighting methods. The best configuration uses eleven neighbors and uniform weights. It achieves precision of about eighty percent, but recall is only thirty-seven point five percent. In other words, its alerts are relatively reliable, but many actual churners are missed. Tuning only slightly improves F1.",
 };
 
 export default function Slide16() {

@@ -7,9 +7,9 @@ import { evaluation } from "../data/modelResults";
 
 export const meta = {
   title: "Held-out evaluation",
-  seconds: 43,
+  seconds: 45,
   notes:
-    "Read the real confusion matrix. Of 2,871 churners, the tree found 2,218 and missed 653. Of 3,046 alerts, 2,218 were correct. The ROC curve summarizes ranking over thresholds; the confusion matrix describes the selected classifier’s predictions.",
+    "Held-out evaluation | 4:13–4:58\n\nOn the test set, the tree achieves eighty-five point zero nine percent accuracy, seventy-four point nine seven percent F1, and an ROC-AUC of zero point eight eight four eight. The confusion matrix shows that of two thousand eight hundred seventy-one actual churners, the model correctly identifies two thousand two hundred eighteen and misses six hundred fifty-three. Recall is therefore seventy-seven point two six percent. Precision is seventy-two point eight two percent, meaning roughly seven out of ten alerts are correct. The close cross-validation and test F1 values are encouraging, although they do not guarantee performance on future customers.",
 };
 
 export default function Slide20() {

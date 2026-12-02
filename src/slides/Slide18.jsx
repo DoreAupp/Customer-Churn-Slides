@@ -7,9 +7,9 @@ import { models } from "../data/modelResults";
 
 export const meta = {
   title: "PCA + KNN",
-  seconds: 34,
+  seconds: 39,
   notes:
-    "The dense-encoded PCA pipeline tested variance targets of 80, 90, 95 and 99 percent alongside the KNN settings. The selected 80 percent target retained 15 components and 80.93 percent variance. Accuracy and AUC remain higher for tuned KNN without PCA.",
+    "PCA and KNN | 3:06–3:45\n\nPCA transforms correlated features into a smaller set of principal components. After preprocessing, we have seventy-four transformed features. Our selected PCA configuration reduces these to fifteen components while retaining eighty point nine three percent of the variance. That is almost eighty percent fewer dimensions. With five neighbors and distance weighting, PCA plus KNN improves mean F1 to zero point five four eight eight, compared with zero point five one one four for tuned KNN. However, accuracy and ROC-AUC are higher without PCA, so compression offers a trade-off rather than improvement on every metric.",
 };
 
 export default function Slide18() {

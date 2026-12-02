@@ -3,9 +3,9 @@ import SlideLayout from "../components/SlideLayout";
 
 export const meta = {
   title: "Conclusion & Q&A",
-  seconds: 22,
+  seconds: 23,
   notes:
-    "Answer the research question. Behavior and purchasing history offer useful predictive information, and outreach is a hypothesis to test. Future work could include ensembles, feature importance and validation on an external cohort. Invite questions.",
+    "Conclusion and Q&A | 5:37–6:00\n\nIn conclusion, customer behavior and purchase history provide useful information for churn prediction. Class balancing improved logistic recall, PCA improved KNN F1, and the tuned decision tree performed best. Future work could explore ensembles, feature importance and external validation. Our next business step would be to test cart recovery with proactive support. Thank you for listening. We welcome your questions.",
 };
 
 export default function Slide22() {

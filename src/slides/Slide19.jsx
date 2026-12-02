@@ -69,9 +69,9 @@ function Comparison() {
 
 export const meta = {
   title: "Model comparison",
-  seconds: 27,
+  seconds: 28,
   notes:
-    "The tuned tree leads the ten configurations on mean cross-validation F1. The comparison table includes all five metrics and F1 variability across folds. We select the winning configuration before fitting it on all training rows for a single held-out evaluation.",
+    "Model comparison | 3:45–4:13\n\nHere we rank all ten configurations using mean cross-validation F1. The tuned decision tree clearly leads, followed by the default tree. Balanced logistic regression and PCA with KNN improve over their respective alternatives but remain behind the tree. We selected the tuned tree using training cross-validation, not the held-out test results. We then fit the chosen configuration on all training records before final evaluation.",
 };
 
 export default function Slide19() {

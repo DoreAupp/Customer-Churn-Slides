@@ -6,9 +6,9 @@ import PipelineDiagram from "../components/PipelineDiagram";
 
 export const meta = {
   title: "Decision tree",
-  seconds: 30,
+  seconds: 36,
   notes:
-    "A tree partitions the feature space by thresholds. Depth and leaf-size restrictions can control overfitting, while balanced class weights account for minority churn. Report the observed gain without attributing it to any undocumented learned split.",
+    "Decision tree | 2:30–3:06\n\nA decision tree classifies customers by repeatedly splitting features at thresholds. It can represent nonlinear patterns and combinations of behaviors. We tune maximum depth, minimum leaf size and class weights. The selected tree has maximum depth ten, at least twenty samples per leaf, and balanced class weights. These restrictions help control complexity. Mean cross-validation F1 increases from zero point six eight two seven to zero point seven four four. Nonlinear patterns may explain its stronger performance, but we have not analyzed individual learned splits here.",
 };
 
 export default function Slide17() {

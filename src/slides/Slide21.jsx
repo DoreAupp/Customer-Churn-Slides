@@ -3,9 +3,9 @@ import SlideLayout from "../components/SlideLayout";
 
 export const meta = {
   title: "Retention actions & limitations",
-  seconds: 37,
+  seconds: 39,
   notes:
-    "Prioritize the segment with both high cart abandonment and repeated calls. Randomly assign eligible customers to outreach or usual care. Compare churn over a prespecified follow-up window and consider the cost of false positives. Win-back and re-engagement are additional tests.",
+    "Retention actions and limitations | 4:58–5:37\n\nBased on our findings, we propose a retention experiment for customers with high cart abandonment and repeated service calls. Randomly assign eligible customers to cart recovery messages with proactive support, or to usual service. Compare subsequent churn and the cost per customer retained over a defined period. We could also test personalized re-engagement and win-back offers. Our limitations are that associations do not establish causality, full-data EDA preceded splitting, feature timing needs verification, and the tree still misses some customers. A controlled experiment is needed before claiming outreach is effective.",
 };
 
 export default function Slide21() {

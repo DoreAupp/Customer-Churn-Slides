@@ -7,7 +7,7 @@ export const meta = {
   title: "Correlation & redundancy",
   seconds: 34,
   notes:
-    "The ranked coefficients measure linear association with the binary target. The matrix also shows relationships among predictors. Read the strongest pairs and keep all features for the models. PCA later tests whether compression helps KNN.",
+    "Correlation and redundancy | 0:00–0:34\n\nThank you. We next use Pearson correlation to examine linear relationships. Customer service calls and cart abandonment have the strongest positive numerical associations with churn, while engagement variables have negative associations. The matrix also shows overlap between predictors: session duration and pages per session have a correlation of zero point seven five seven, and session duration and mobile usage have a similar correlation. We retain these predictors rather than automatically removing them. Their redundancy motivates our later PCA experiment.",
 };
 
 export default function Slide13() {

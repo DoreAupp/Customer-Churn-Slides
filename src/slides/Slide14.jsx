@@ -5,9 +5,9 @@ import PipelineDiagram from "../components/PipelineDiagram";
 
 export const meta = {
   title: "Split & preprocessing",
-  seconds: 35,
+  seconds: 43,
   notes:
-    "EDA took place before splitting and could indirectly inform decisions. The actual fitted transformations are fold-local. The held-out set contains 9,935 customers. Grid searches select parameters by mean churn F1 on the training folds.",
+    "Split and preprocessing | 0:34–1:17\n\nAfter descriptive EDA, we separate the predictors and target and use an eighty-twenty stratified split with random seed forty-two. This gives us thirty-nine thousand seven hundred thirty-nine training customers and nine thousand nine hundred thirty-five test customers. The numerical pipeline uses median imputation and standard scaling; the categorical pipeline uses most-frequent imputation and one-hot encoding. These transformations are fitted inside each training fold. We compare models using five-fold stratified cross-validation and tune parameters with GridSearchCV based on mean F1. Full-data EDA before splitting remains a limitation because it can indirectly influence our modeling decisions.",
 };
 
 export default function Slide14() {

@@ -6,9 +6,9 @@ import { models } from "../data/modelResults";
 
 export const meta = {
   title: "Baseline & logistic regression",
-  seconds: 35,
+  seconds: 40,
   notes:
-    "The most-frequent dummy predicts no churn for everyone. It gets the majority class right but finds no churners. In logistic regression, balancing the classes raises the cost of missing churners and roughly doubles recall. Tuning C adds very little beyond balancing.",
+    "Baseline and logistic regression | 1:17–1:57\n\nOur dummy classifier always predicts no churn. It achieves seventy-one point one percent accuracy but identifies none of the churners. Default logistic regression improves accuracy, but recall is only thirty-five percent. With balanced class weights, recall approximately doubles to seventy percent, and F1 rises from zero point four six four to zero point five seven five five. Although accuracy decreases, we detect more customers at risk. Tuning the regularization parameter C to zero point one adds only a small improvement. This is why we prioritize F1 rather than accuracy alone.",
 };
 
 export default function Slide15() {
