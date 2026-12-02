@@ -47,7 +47,7 @@ function Comparison() {
               textposition: "outside",
               cliponaxis: false,
               marker: {
-                color: models.map((r, i) => (i === 0 ? "#205d9a" : "#80a5c2")),
+                color: models.map((r, i) => (i === 0 ? "#258254" : "#70b291")),
               },
             },
           ]}
@@ -57,7 +57,7 @@ function Comparison() {
             xaxis: {
               range: [0, 1],
               title: { text: "Mean CV F1" },
-              gridcolor: "#e4e9ef",
+              gridcolor: "#c8dcd2",
             },
             bargap: 0.33,
           }}

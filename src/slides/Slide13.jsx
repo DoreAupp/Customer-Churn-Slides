@@ -35,7 +35,7 @@ export default function Slide13() {
                 <div className="corr-axis">
                   <i
                     style={{
-                      background: +r > 0 ? "var(--coral)" : "steelblue",
+                      background: +r > 0 ? "var(--coral)" : "var(--steel)",
                       left: +r > 0 ? "50%" : 50 - Math.abs(r) * 150 + "%",
                       width: Math.abs(r) * 150 + "%",
                     }}

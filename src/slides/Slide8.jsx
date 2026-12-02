@@ -52,7 +52,7 @@ export default function Slide8() {
             })}
           </div>
           <div className="chart-key">
-            Steelblue dot · lowest rate　 /　 Coral dot · highest rate
+            Green dot · lowest rate　 /　 Coral dot · highest rate
           </div>
         </div>
         <div className="insight">

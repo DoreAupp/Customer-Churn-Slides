@@ -3,15 +3,15 @@
 @tailwind utilities;
 
 :root {
-  --ink: #142d46;
-  --blue: #255d9a;
-  --muted: #536679;
-  --steel: steelblue;
+  --ink: #153c29;
+  --blue: #298356;
+  --muted: #4d6a5c;
+  --steel: #357658;
   --coral: #e88f7c;
-  --line: #d7e0e7;
+  --line: #bdd4c9;
   font-family: Inter, "Helvetica Neue", Arial, sans-serif;
   color: var(--ink);
-  background: #f3f5f7;
+  background: #d7e2dc;
   font-synthesis: none;
 }
 * {
@@ -92,7 +92,7 @@ small {
 }
 .brand-mark i:nth-child(2) {
   height: 12px;
-  background: #aac5e3;
+  background: #92d3b3;
 }
 .brand-mark i:last-child {
   height: 17px;
@@ -107,7 +107,7 @@ small {
 .brand-course {
   font: 600 12px/1 monospace;
   letter-spacing: 1px;
-  color: #677584;
+  color: #5f756a;
 }
 .tools {
   gap: 10px;
@@ -128,7 +128,7 @@ small {
 .tools button:hover,
 .arrows button:hover:not(:disabled),
 .segmented button:hover {
-  background: #eaf2f9;
+  background: #c8ebd9;
 }
 .workspace {
   width: min(calc(100% - 8vw), 1380px, calc((100dvh - 207px) * 16 / 9));
@@ -149,25 +149,25 @@ small {
   gap: 7px;
   border-radius: 5px;
   padding: 7px 10px;
-  color: #5a6c7b;
+  color: #536c60;
   font-size: clamp(10px, 0.96vw, 14px);
   font-weight: 600;
 }
 .sections small {
   font: 10px monospace;
-  color: #75899b;
+  color: #6a8b7a;
 }
 .sections .active {
-  background: #e1ebf5;
-  color: #234f7b;
+  background: #c1e6d4;
+  color: #256947;
 }
 .sections .active small {
-  color: #2b6094;
+  color: #2e7e56;
 }
 .paper {
-  border: 1px solid #cdd6de;
+  border: 1px solid #b5cbc0;
   background: white;
-  box-shadow: 0 3px 12px #17314509;
+  box-shadow: 0 3px 12px #183b2909;
   position: relative;
 }
 .stage {
@@ -216,7 +216,7 @@ small {
     Arial,
     sans-serif;
   letter-spacing: 1.5px;
-  color: #65778a;
+  color: #5d7a6c;
 }
 .slide-footer > span {
   gap: 10px;
@@ -233,7 +233,7 @@ small {
 }
 .slide-footer em {
   font-style: normal;
-  color: #a5b6c7;
+  color: #92b6a4;
 }
 .eyebrow {
   gap: 12px;
@@ -262,7 +262,7 @@ small {
   font-weight: 700;
   letter-spacing: -4.5px;
   margin: 33px 0 22px;
-  color: #142f4a;
+  color: #163f2a;
 }
 .cover h1 span {
   color: var(--blue);
@@ -270,7 +270,7 @@ small {
 .cover-description {
   font-size: 22px;
   line-height: 1.55;
-  color: #5a6a7a;
+  color: #536c5f;
 }
 .cover-meta {
   margin-top: 38px;
@@ -284,7 +284,7 @@ small {
   padding-left: 26px;
 }
 .cover-meta svg {
-  color: #45698e;
+  color: #437b5f;
   width: 23px;
   height: 23px;
 }
@@ -305,17 +305,17 @@ small {
   display: block;
 }
 .cover-meta small {
-  color: #6a7886;
+  color: #61776c;
   margin-bottom: 4px;
 }
 .cover-meta b {
   font-size: 17px;
 }
 .cover-figure {
-  background: #eff5fb;
+  background: #cbeedc;
   position: relative;
   overflow: hidden;
-  border: 1px solid #d4e1eb;
+  border: 1px solid #b8dac9;
   height: 476px;
   align-self: center;
 }
@@ -332,7 +332,7 @@ small {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: #426889;
+  color: #40775b;
   font-family: monospace;
   z-index: 1;
 }
@@ -347,9 +347,9 @@ small {
   display: flex;
   align-items: center;
   gap: 7px;
-  background: #eef5f9e8;
+  background: #cdeadbe8;
   padding: 5px 7px;
-  color: #37597a;
+  color: #366950;
   font: 600 10px monospace;
   letter-spacing: 1px;
 }
@@ -365,7 +365,7 @@ small {
   left: 0;
   width: 100%;
   height: 3px;
-  background: #dae4ed;
+  background: #bedccd;
 }
 .progress-track > div {
   height: 100%;
@@ -379,7 +379,7 @@ small {
 .counter {
   gap: 6px;
   font: 13px monospace;
-  color: #758390;
+  color: #6b8075;
 }
 .counter b {
   color: var(--ink);
@@ -387,8 +387,8 @@ small {
 }
 .current-title {
   font-size: 13px;
-  color: #5a6878;
-  border-left: 1px solid #c8d1d9;
+  color: #536a5e;
+  border-left: 1px solid #b1c6bc;
   padding-left: 16px;
 }
 .arrows {
@@ -400,7 +400,7 @@ small {
   width: 41px;
   display: grid;
   place-items: center;
-  border: 1px solid #c3ced7;
+  border: 1px solid #adc4b9;
   border-radius: 5px;
   background: white;
 }
@@ -446,7 +446,7 @@ small {
 }
 .slide-body p {
   margin-bottom: 14px;
-  color: #44596c;
+  color: #405e4f;
 }
 .slide-body p:last-child {
   margin-bottom: 0;
@@ -473,7 +473,7 @@ small {
 .takeaway {
   border-left: 4px solid var(--blue);
   padding: 12px 17px;
-  background: #edf3f8;
+  background: #cde8da;
   font-size: 19px;
   line-height: 1.36;
   font-weight: 550;
@@ -483,7 +483,7 @@ small {
 .insight,
 .qa {
   padding: 30px;
-  background: #edf3f8;
+  background: #cde8da;
 }
 .quote {
   border-left: 4px solid var(--blue);
@@ -570,8 +570,8 @@ blockquote {
   font-size: 20px;
 }
 .data-table thead th {
-  color: #39566e;
-  background: #edf3f7;
+  color: #375f4b;
+  background: #cee6da;
   font-weight: 650;
 }
 .data-table tbody th {
@@ -593,7 +593,7 @@ blockquote {
 .missing i,
 .bar-list i {
   height: 10px;
-  background: steelblue;
+  background: #357658;
   display: block;
 }
 .missing b,
@@ -630,7 +630,7 @@ blockquote {
   display: block;
   font-size: 62px;
   letter-spacing: -2px;
-  color: steelblue;
+  color: #357658;
   line-height: 1;
 }
 .distribution > div:last-child {
@@ -650,7 +650,7 @@ blockquote {
 }
 .stacked i:first-child {
   width: 71.1%;
-  background: steelblue;
+  background: #357658;
 }
 .stacked i:last-child {
   flex: 1;
@@ -662,7 +662,7 @@ blockquote {
   gap: 26px;
 }
 .workflow > div {
-  border-top: 2px solid #849fb8;
+  border-top: 2px solid #75a88e;
   padding-top: 10px;
 }
 .workflow small {
@@ -713,7 +713,7 @@ blockquote {
 }
 .figure-dialog::backdrop,
 .overview::backdrop {
-  background: #122c4680;
+  background: #143b2880;
 }
 .dumb-row {
   display: grid;
@@ -722,16 +722,16 @@ blockquote {
   align-items: center;
   height: 40px;
   font-size: 17px;
-  border-bottom: 1px solid #e4eaf0;
+  border-bottom: 1px solid #c8ddd3;
 }
 .dumb-axis {
   height: 4px;
-  background: #eaf0f5;
+  background: #cce3d8;
   position: relative;
 }
 .dumb-axis i {
   position: absolute;
-  background: #aabac9;
+  background: #96b8a7;
   height: 4px;
 }
 .dumb-axis i:before,
@@ -742,7 +742,7 @@ blockquote {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: steelblue;
+  background: #357658;
 }
 .dumb-axis i:after {
   right: 0;
@@ -761,7 +761,7 @@ blockquote {
 }
 .heat th {
   font-size: 17px;
-  color: #456075;
+  color: #416654;
 }
 .heat td {
   border: 3px solid white;
@@ -789,7 +789,7 @@ blockquote {
   background: linear-gradient(
     to right,
     transparent 49.5%,
-    #778795 50%,
+    #6c8579 50%,
     transparent 50.5%
   );
 }
@@ -808,7 +808,7 @@ blockquote {
 }
 .pipeline {
   gap: 10px;
-  background: #f3f6f9;
+  background: #d4e7dd;
   padding: 13px 17px;
   font-size: 16px;
 }
@@ -823,12 +823,12 @@ blockquote {
 .merge {
   height: 38px;
   width: 14px;
-  border: solid #8299ae;
+  border: solid #739e89;
   border-width: 1px 1px 1px 0;
 }
 .pipe-node,
 .pipe-end {
-  border: 1px solid #b4c6d7;
+  border: 1px solid #9ec6b2;
   background: white;
   padding: 10px;
 }
@@ -846,7 +846,7 @@ blockquote {
 }
 .metric-pair > span {
   font-size: 32px;
-  color: #8d9dad;
+  color: #7e9d8d;
 }
 .bar-list > div {
   grid-template-columns: 138px 1fr 62px;
@@ -855,7 +855,7 @@ blockquote {
   margin-top: 15px;
 }
 .bar-list > div > div {
-  background: #e5edf4;
+  background: #c6e3d5;
 }
 .chart-toolbar {
   justify-content: space-between;
@@ -888,7 +888,7 @@ blockquote {
   padding: 42px;
 }
 .qa span {
-  color: #b8cfe6;
+  color: #9ed6ba;
 }
 .qa strong {
   display: block;
@@ -896,7 +896,7 @@ blockquote {
   letter-spacing: -5px;
 }
 .qa p {
-  color: #d5e2ee;
+  color: #b8decb;
 }
 .overview,
 .presenter {
@@ -959,7 +959,7 @@ blockquote {
 }
 .overview-list button:hover,
 .overview-list button[aria-current] {
-  background: #e7f0f8;
+  background: #c5ead8;
 }
 .overview-list button span {
   font: 11px monospace;
@@ -1173,7 +1173,7 @@ blockquote {
 .detail-link {
   color: var(--blue);
   text-decoration: underline;
-  text-decoration-color: #adbed1;
+  text-decoration-color: #98c0ac;
   text-underline-offset: 4px;
 }
 .category-dialog {
@@ -1187,7 +1187,7 @@ blockquote {
   overflow: auto;
 }
 .category-dialog::backdrop {
-  background: #122c4680;
+  background: #143b2880;
 }
 .category-dialog header {
   position: sticky;

@@ -62,7 +62,7 @@ export function Plot({ traces, layout = {}, label, height = 325 }) {
           font: {
             family: "Inter, Arial, sans-serif",
             size: 15,
-            color: "#243950",
+            color: "#234534",
           },
           paper_bgcolor: "transparent",
           plot_bgcolor: "transparent",
