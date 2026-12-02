@@ -7,7 +7,7 @@ export const meta = {
   title: "Numerical distributions",
   seconds: 28,
   notes:
-    "Read each histogram by its own scale. A long upper tail makes the full order-value histogram difficult to read. The focused view keeps values through the 99th percentile. All valid observations are retained for modeling.",
+    "The stretch\nHook: a few giant orders stretch the chart.\n\nHere we look at one variable at a time. Look at order value. A typical order is about 113, but the biggest one is over 9,600. A few huge orders stretch the chart, so we show only the bottom 99% to see the normal range. This only changes the picture. We still keep those customers in the data.",
 };
 
 export default function Slide6() {

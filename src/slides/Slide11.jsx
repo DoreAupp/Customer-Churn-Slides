@@ -6,7 +6,7 @@ export const meta = {
   title: "Spending & mobile engagement",
   seconds: 27,
   notes:
-    "Point out the surprising result. Churners have higher order values alongside fewer purchases and lower engagement. The spending plot also limits its display to the dataset’s 99th percentile. An order-value association does not imply causation.",
+    "The surprise\nHook: big orders, not loyal.\n\nHere is a surprise. Customers who churned have a higher typical order value, 124 compared with 109. But they shop less often, use the app less and log in less. So a big order does not mean a loyal customer. Also, this is just an association. It doesn't prove that spending causes churn.",
 };
 
 export default function Slide11() {

@@ -16,7 +16,7 @@ export const meta = {
   title: "Churn across numerical intervals",
   seconds: 30,
   notes:
-    "For each feature, the notebook computes churn rates in quartile groups, excluding that feature’s missing values. Compare the minimum and maximum observed rates, which need not occur in the first and fourth quartiles. The highest abandonment quartile is especially distinct.",
+    "The groups\nHook: low group vs high group.\n\nNext, we split each feature into four groups and check the churn rate in each. Cart abandonment shows the biggest jump. Customers in the lowest group churned 19% of the time. Customers in the highest group churned 53% of the time, almost three times more. Groups can show patterns that one correlation number might miss.",
 };
 
 export default function Slide8() {

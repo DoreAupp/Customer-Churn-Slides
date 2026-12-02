@@ -7,7 +7,7 @@ export const meta = {
   title: "Combined customer friction",
   seconds: 42,
   notes:
-    "Read the corners of the matrix. Service calls are grouped as zero through four, five through seven and eight or more. Abandonment is divided into thirds among customers with both measurements available. Contrast the overall churn rate of 28.90% with the high-high segment.",
+    "The danger zone\nHook: two bad signs together, 9% vs 59%.\n\nFinally, we combine two warning signs: cart abandonment and service calls. Look at the two corners. Customers with low abandonment and few calls churn only 9% of the time. Customers with high abandonment and many calls churn 59% of the time. That is a gap of almost 50 percentage points, and the overall churn rate is 29%. This is a good group to target with retention outreach. But it doesn't prove that outreach works, and we would need a test for that. Now I'll hand over to Dore, who will talk about correlation and our models.",
 };
 
 export default function Slide12() {

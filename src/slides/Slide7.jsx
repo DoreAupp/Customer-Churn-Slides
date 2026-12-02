@@ -7,7 +7,7 @@ export const meta = {
   title: "Numerical predictors by churn",
   seconds: 26,
   notes:
-    "Compare medians within each outcome. Churned customers log in less often, spend less time per session and make fewer purchases. The boxes overlap, so a single measure cannot reliably classify every shopper.",
+    "The comparison\nHook: leavers do less, complain more.\n\nNow we compare customers who stayed with customers who left. Leavers log in less, 8 times versus 12. They buy less, 10 versus 13. They abandon more carts, 67% versus 56%. And they call customer service more, 7 times versus 5. But the boxplot shows the groups overlap. No single behavior separates them perfectly.",
 };
 
 export default function Slide7() {

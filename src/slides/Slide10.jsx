@@ -6,7 +6,7 @@ export const meta = {
   title: "Engagement & purchasing",
   seconds: 27,
   notes:
-    "The notebook draws a stratified sample of 3,000 with seed 42. Bubble size represents purchases in the engagement plot. Scatterplots omit unavailable coordinates. The supporting medians use the full cleaned data.",
+    "Together\nHook: more logins, longer sessions; more abandonment, fewer purchases.\n\nNow we look at two things at once. On the left, customers who log in more also stay longer in each session. On the right, customers who abandon more carts tend to buy less. The colors show churn status. To keep the plots readable, we used a sample of 3,000 customers. The medians use all the data.",
 };
 
 export default function Slide10() {

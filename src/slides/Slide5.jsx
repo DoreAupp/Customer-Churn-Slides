@@ -5,7 +5,7 @@ export const meta = {
   title: "Target distribution & study design",
   seconds: 29,
   notes:
-    "Only about three in ten customers churn. This creates a misleading accuracy benchmark. Stress that the exploratory analysis covers all cleaned customers, followed by a stratified split and fold-specific preprocessing.",
+    "The split\nHook: 7 stay, 3 leave.\n\nIn our data, about 7 out of 10 customers stayed, and about 3 out of 10 churned. This matters because a lazy model that always says 'no churn' would be right 71% of the time, but it would catch zero churners. So we don't judge models by accuracy alone. Our plan is simple: clean the data, explore it, then split it and build models.",
 };
 
 export default function Slide5() {

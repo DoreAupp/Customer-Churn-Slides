@@ -1204,3 +1204,8 @@ blockquote {
 .category-dialog header button {
   font-size: 16px;
 }
+
+/* Preserve speaker-note titles, hooks, and paragraph breaks. */
+.notes p {
+  white-space: pre-line;
+}

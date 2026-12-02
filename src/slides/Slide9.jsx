@@ -13,7 +13,7 @@ export const meta = {
   title: "Categorical predictors",
   seconds: 24,
   notes:
-    "City has the widest categorical gap. Melbourne is the upper endpoint and Toulouse is the lower one. Compare this 6.50-point gap with the much larger behavioral differences. No formal significance tests were performed.",
+    "The small gaps\nHook: who they are matters less than what they do.\n\nFor categories like city, country, gender and signup quarter, the gaps are small. The biggest is city, with 6.5 percentage points between Melbourne and Toulouse. But the groups have very different sizes, and we did not run significance tests. So we can't say these features don't matter. We can only say the gaps look smaller than the behavior gaps.",
 };
 
 export default function Slide9() {
